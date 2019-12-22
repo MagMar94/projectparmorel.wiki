@@ -4,7 +4,7 @@ Welcome to the projectparmorel wiki!
 This is a brief introduction on how to use the algorithm to repair models.
 
 ## 1. Create an instance of a ModelFxer
-First, create an instance of a `ModelFixer`. You need to create a model fixer implementation that handle the type of model you want to handle. For now, the only implementation that exists is for [Ecore](https://wiki.eclipse.org/Ecore).
+First, create an instance of a `ModelFixer`. You need to create a model fixer implementation that handle the type of model you want to handle. For now, the only implementation that exists is for [Ecore](https://wiki.eclipse.org/Ecore). If you want to handle other model-types you can create an implementations as described [here](https://github.com/MagMar94/projectparmorel/wiki/How-to-expand-the-algorithm-to-handle-other-model-types).
 
 Example:
 `private ModelFixer modelFixer = new EcoreQModelFixer();`
