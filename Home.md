@@ -10,7 +10,7 @@ Example:
 `private ModelFixer modelFixer = new EcoreQModelFixer();`
 
 ## 2. Set the preferences
-Second, you need to select some preferences. The preferences are fed to the algorithm through a `List` of `Integer`s. The preferences are as follows:
+Second, you need to select some preferences. The preferences are fed to the algorithm through a `List` of `PreferenceOption`s. This is stored in the Q-table with their respecive ID's. The preferences are as follows:
 
 | Integer | Meaning                                          |
 |---------|--------------------------------------------------|
@@ -26,7 +26,7 @@ Second, you need to select some preferences. The preferences are fed to the algo
 Retrieve a reference to the file containing the model you want to fix. The reference needs to be of type `java.io.File`.
 
 ## 4. Feed the information to the algorithm.
-First, set the preferences as a `List` of `Integer`s.
+First, set the preferences as a `List` of `PreferenceOption`s.
 `modelFixer.setPreferences(preferences);`
 Then, call fix model with the file as a parameter.
 `Solution optimalSolution = modelFixer.fixModel(modelfile);`
